@@ -1,0 +1,10 @@
+{
+  "item.techcraft.pig_iron_ingot": "Pig Iron",
+  "item.techcraft.steel_ingot": "Steel Ingot",
+
+  "block.techcraft.pig_iron_block": "Pig Iron Block",
+  "block.techcraft.simple_furnace": "Pig Transformer",
+
+  "creativetab.techcraft_materials": "Techcraft Materials",
+  "config.jade.plugin_techcraft.basic_provider": "HELP"
+}

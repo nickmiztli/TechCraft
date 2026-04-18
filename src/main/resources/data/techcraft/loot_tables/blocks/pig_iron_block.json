@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft_item",
+          "name": "techcraft.pig_iron_block"
+        }
+      ]
+    }
+  ]
+}
